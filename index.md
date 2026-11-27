@@ -15,9 +15,6 @@ full-width: true
     <div class="timeline-item">
       <h4>Sep 2025 – Oct 2026</h4>
       <p>MSc Data Science, University of South Wales, UK</p>
-      <p>
-        Status: Academic requirements completed; formal award confirmation pending.
-      </p>
     </div>
 
     <div class="timeline-item">
