@@ -58,15 +58,7 @@ new Typed("#about-typed", {
     <!-- PROFESSIONAL PROFILE -->
     <h3>Professional Profile</h3>
     <p>
-      Data analyst and emerging data scientist with experience in business
-      intelligence, operational reporting and applied analytics. Having
-      completed the taught and project components of an MSc in Data Science
-      at the University of South Wales and defended a dissertation on
-      crime-pattern recognition and prediction using LAPD data, I bring
-      practical analytical experience across Python, R, SQL, machine learning,
-      natural language processing, Hadoop MapReduce and AWS cloud technologies.
-      My work focuses on transforming data into actionable insights, evaluating
-      analytical models and supporting evidence-based decision-making.
+      Data Analytics and Data Science professional with 5+ years of experience in data analysis, business intelligence, operational reporting, and evidence-based decision-making, complemented by postgraduate training   in Data Science. I have hands-on experience using Python, R, SQL, and Excel for data analysis, statistical modeling, and database management, along with Power BI for dashboard development, KPI monitoring, and performance reporting. My technical expertise extends to machine learning, predictive analytics, natural language processing, big data technologies, and AWS cloud infrastructure, demonstrated through academic and hands-on projects involving large-scale datasets, classification, forecasting, spatial analysis, and cloud-based data solutions. I translate complex data into actionable insights that support informed business decisions.
     </p>
 
     <!-- TECHNICAL SKILLS -->
